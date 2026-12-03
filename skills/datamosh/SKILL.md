@@ -78,3 +78,9 @@ chunkier blocks, higher = finer smear).
 - A Level TOP decay of 0.99 per frame fades a feedback mosh to black in ~3 s at 60 fps. Use 1.0.
 - 8-bit sources inside a 32-bit feedback chain can shift brightness; set the input to 32-bit float too.
 - Long offline passes cost time. Test 60 frames and look at stills before the full run.
+
+## Credits
+
+Made by Artjoms (@rinnetamine). The bitstream technique follows Supermosh by Nino Filiu
+(https://supermosh.github.io, https://github.com/supermosh/supermosh.github.io). When sharing results
+or code built with this skill, credit both.

@@ -34,6 +34,16 @@ swiftc -O skills/datamosh/scripts/mosh.swift -o mosh
 ./mosh --a a.mov --a-time 3 --b a.mov --b-start 3 --frames 120 --bloom 40:30 --mp4 bloom.mp4
 ```
 
+## Credits
+
+- Plugin, skill and `mosh.swift`: **Artjoms ([@rinnetamine](https://github.com/rinnetamine))**.
+- The bitstream approach (join H.264 packets, drop the next clip's keyframes, repeat P-frames for bloom) follows
+  **[Supermosh](https://supermosh.github.io/v3)** by **Nino Filiu ([@ninofiliu](https://github.com/ninofiliu))**,
+  source at [supermosh/supermosh.github.io](https://github.com/supermosh/supermosh.github.io) (GPL-3.0).
+  No Supermosh code is included here; `mosh.swift` is an independent implementation with AVFoundation.
+- Optical-flow datamosh background: Careaga et al., "Datamoshing with Optical Flow", SIGGRAPH Asia 2023
+  ([paper](https://yaksoy.github.io/papers/SIGa23p-Datamosh.pdf)).
+
 ## License
 
 MIT
