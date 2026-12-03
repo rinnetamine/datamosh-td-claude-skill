@@ -1,5 +1,9 @@
 # Datamosh plugin for Claude Code
 
+![Datamosh: fireworks frame moshed by road footage](media/datamosh.gif)
+
+*Fireworks keyframe + road P-frames (6 s, made with `mosh.swift`).*
+
 Real H.264 bitstream datamoshing on macOS: I-frame removal transitions, P-frame bloom and seamless
 moshed loops, with notes for TouchDesigner. Same principle as Supermosh / Avidemux moshing, done with
 macOS's built-in encoder, so nothing extra to install.
