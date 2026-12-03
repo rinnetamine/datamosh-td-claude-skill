@@ -1,0 +1,8 @@
+{
+  "name": "datamosh-tools",
+  "owner": { "name": "rinnetamine" },
+  "description": "Datamosh plugin for Claude Code.",
+  "plugins": [
+    { "name": "datamosh", "source": "./", "description": "Real H.264 bitstream datamoshing on macOS (transitions, bloom, loops).", "version": "1.0.0" }
+  ]
+}

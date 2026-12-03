@@ -1,0 +1,39 @@
+# Datamosh plugin for Claude Code
+
+Real H.264 bitstream datamoshing on macOS: I-frame removal transitions, P-frame bloom and seamless
+moshed loops, with notes for TouchDesigner. Same principle as Supermosh / Avidemux moshing, done with
+macOS's built-in encoder, so nothing extra to install.
+
+## Install
+
+From a local folder:
+```
+/plugin marketplace add /path/to/datamosh-plugin
+/plugin install datamosh@datamosh-tools
+```
+or from GitHub, after pushing this folder to a repo:
+```
+/plugin marketplace add <github-user>/<repo>
+/plugin install datamosh@datamosh-tools
+```
+
+## Requirements
+
+- macOS with Xcode Command Line Tools (`xcode-select --install`) for `swiftc`
+- Input videos AVFoundation can read (mov, mp4, mts, …)
+
+## Use
+
+Ask Claude for a datamosh ("mosh the end of clip A into clip B", "bloom this shot", "make the video loop
+with a datamosh"). The `datamosh` skill builds `skills/datamosh/scripts/mosh.swift` and runs it.
+
+Direct use:
+```bash
+swiftc -O skills/datamosh/scripts/mosh.swift -o mosh
+./mosh --a a.mov --a-time 8.16 --b b.mov --frames 360 --fps 60 --mp4 mosh.mp4 --png frames
+./mosh --a a.mov --a-time 3 --b a.mov --b-start 3 --frames 120 --bloom 40:30 --mp4 bloom.mp4
+```
+
+## License
+
+MIT

@@ -1,0 +1,8 @@
+{
+  "name": "datamosh",
+  "displayName": "Datamosh",
+  "version": "1.0.0",
+  "description": "Real H.264 bitstream datamoshing (I-frame removal and P-frame bloom) on macOS, plus how to use the result in TouchDesigner and video edits.",
+  "author": { "name": "rinnetamine" },
+  "license": "MIT"
+}
