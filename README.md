@@ -8,12 +8,12 @@ macOS's built-in encoder, so nothing extra to install.
 
 From a local folder:
 ```
-/plugin marketplace add /path/to/datamosh-claude-skill
+/plugin marketplace add /path/to/datamosh-td-claude-skill
 /plugin install datamosh@datamosh-tools
 ```
 or from GitHub, after pushing this folder to a repo:
 ```
-/plugin marketplace add rinnetamine/datamosh-claude-skill
+/plugin marketplace add rinnetamine/datamosh-td-claude-skill
 /plugin install datamosh@datamosh-tools
 ```
 
