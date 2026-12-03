@@ -1,5 +1,8 @@
 // mosh.swift: real H.264 bitstream datamosh on macOS (AVFoundation + VideoToolbox, nothing to install).
 //
+// Technique credit: Supermosh by Nino Filiu (@ninofiliu), https://supermosh.github.io
+// (source: https://github.com/supermosh/supermosh.github.io). This file is an independent reimplementation.
+//
 // How it works (same idea as Supermosh / Avidemux moshing):
 //   1. Encode clip A and clip B SEPARATELY with H.264, no B-frames, one keyframe each.
 //   2. Join A's packets with B's packets but DROP B's keyframe (I-frame removal).

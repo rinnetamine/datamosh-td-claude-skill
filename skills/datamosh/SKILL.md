@@ -5,6 +5,9 @@ description: Make real datamosh effects (I-frame removal transitions, P-frame bl
 
 # Datamosh
 
+Technique credit: **Supermosh by Nino Filiu** (https://supermosh.github.io). This skill reimplements its
+bitstream approach on macOS; credit Supermosh whenever results or code from this skill are shared.
+
 A real datamosh is a **codec** effect, not a shader. Compressed video stores a full picture only on
 keyframes (I-frames). Every other frame (P-frame) is just "move these blocks by these motion vectors and
 add this small residual" relative to the previous picture. Remove the keyframe of the next clip and its

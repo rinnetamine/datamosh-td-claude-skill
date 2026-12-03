@@ -1,5 +1,10 @@
 # Datamosh plugin for Claude Code
 
+> **Based on [Supermosh](https://supermosh.github.io/v3) by [Nino Filiu (@ninofiliu)](https://github.com/ninofiliu).**
+> The technique here (joining H.264 packets, dropping the next clip's keyframes, repeating P-frames for bloom)
+> is Nino's approach from Supermosh ([source](https://github.com/supermosh/supermosh.github.io), GPL-3.0).
+> This repo is an independent macOS/AVFoundation reimplementation packaged as a Claude Code skill. Please support and credit the original.
+
 ![Datamosh: fireworks frame moshed by road footage](media/datamosh.gif)
 
 *Fireworks keyframe + road P-frames (6 s, made with `mosh.swift`).*
